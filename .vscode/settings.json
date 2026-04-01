@@ -1,0 +1,9 @@
+{
+    "mdk.referenceApplications": [
+        {
+            "name": "SAPAssetManager",
+            "path": "c:\\Users\\ext-rc\\OneDrive - Ahlstrom Oyj\\Documents\\almCode\\ALMMetadata\\ASSETMGRMD250500_0-80009446\\Application.app",
+            "comp": "ZSAPAssetManager"
+        }
+    ]
+}
